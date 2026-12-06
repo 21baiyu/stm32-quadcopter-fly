@@ -1,0 +1,18 @@
+{
+    "C_Cpp.intelliSenseEngine": "default",
+    "idf.espIdfPathWin": "C:\\esp32\\espressif\\Espressif\\frameworks\\esp-idf-v5.1.6",
+    "idf.pythonInstallPath": "C:\\esp32\\espressif\\Espressif\\python_env\\idf5.1_py3.11_env\\Scripts\\python.exe",
+    "idf.openOcdConfigs": [
+        "board/esp32s3-builtin.cfg"
+    ],
+    "idf.portWin": "COM9",
+    "idf.toolsPathWin": "C:\\esp32\\espressif\\Espressif",
+    "idf.flashType": "UART",
+    "idf.customExtraVars": {
+        "OPENOCD_SCRIPTS": "C:\\esp32\\espressif\\Espressif\\tools\\openocd-esp32\\v0.12.0-esp32-20241016\\openocd-esp32\\share\\openocd\\scripts",
+        "IDF_CCACHE_ENABLE": "1",
+        "ESP_ROM_ELF_DIR": "C:\\esp32\\espressif\\Espressif\\tools\\esp-rom-elfs\\20230320\\",
+        "IDF_PYTHON_ENV_PATH": "C:\\esp32\\espressif\\Espressif\\python_env\\idf5.1_py3.11_env",
+        "IDF_TARGET": "esp32s3"
+    }
+}

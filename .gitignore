@@ -1,0 +1,41 @@
+# ---------- 系统 / 编辑器 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- ESP-IDF（Fly Esp32s3 / Fly Remoter）----------
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+*.log
+
+# ---------- Keil MDK（STM32F411 / Bootloader）----------
+OBJ/
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.o
+*.d
+*.crf
+*.axf
+*.dep
+*.lnp
+*.lst
+*.map
+*.htm
+*.sct
+*.iex
+*.tra
+*.build_log.htm
+*.uvguix.*
+*.uvoptx
+*.uvprojx.bak
+*.bak
+JLinkLog.txt
+
+# ---------- Python / 其他 ----------
+__pycache__/
+.venv/
+*.pyc
